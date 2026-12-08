@@ -6,13 +6,32 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		9452C25830C8B4540063E594 /* FirebaseMessaging in Frameworks */ = {isa = PBXBuildFile; productRef = 9452C25730C8B4540063E594 /* FirebaseMessaging */; };
+		9452C25A30C8B45E0063E594 /* FirebaseCore in Frameworks */ = {isa = PBXBuildFile; productRef = 9452C25930C8B45E0063E594 /* FirebaseCore */; };
+		94ED4DD9307978CB00DD39DF /* FacebookCore in Frameworks */ = {isa = PBXBuildFile; productRef = 94ED4DD8307978CB00DD39DF /* FacebookCore */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
 		9491888930114473009F16E3 /* ManPrime.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ManPrime.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		94ED4DD6307975FC00DD39DF /* Exceptions for "ManPrime" folder in "ManPrime" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 9491888830114473009F16E3 /* ManPrime */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		9491888B30114473009F16E3 /* ManPrime */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				94ED4DD6307975FC00DD39DF /* Exceptions for "ManPrime" folder in "ManPrime" target */,
+			);
 			path = ManPrime;
 			sourceTree = "<group>";
 		};
@@ -23,16 +42,27 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				9452C25830C8B4540063E594 /* FirebaseMessaging in Frameworks */,
+				9452C25A30C8B45E0063E594 /* FirebaseCore in Frameworks */,
+				94ED4DD9307978CB00DD39DF /* FacebookCore in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
+		9452C25630C8B4540063E594 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
 		9491888030114473009F16E3 = {
 			isa = PBXGroup;
 			children = (
 				9491888B30114473009F16E3 /* ManPrime */,
+				9452C25630C8B4540063E594 /* Frameworks */,
 				9491888A30114473009F16E3 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -65,6 +95,9 @@
 			);
 			name = ManPrime;
 			packageProductDependencies = (
+				94ED4DD8307978CB00DD39DF /* FacebookCore */,
+				9452C25730C8B4540063E594 /* FirebaseMessaging */,
+				9452C25930C8B45E0063E594 /* FirebaseCore */,
 			);
 			productName = ManPrime;
 			productReference = 9491888930114473009F16E3 /* ManPrime.app */;
@@ -86,14 +119,23 @@
 				};
 			};
 			buildConfigurationList = 9491888430114473009F16E3 /* Build configuration list for PBXProject "ManPrime" */;
-			developmentRegion = en;
+			developmentRegion = "pt-BR";
 			hasScannedForEncodings = 0;
 			knownRegions = (
 				en,
 				Base,
+				"pt-BR",
+				es,
+				"es-419",
+				de,
+				fr,
 			);
 			mainGroup = 9491888030114473009F16E3;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				94ED4DD7307978CB00DD39DF /* XCRemoteSwiftPackageReference "facebook-ios-sdk" */,
+				9414066330C875B1008641E0 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 9491888A30114473009F16E3 /* Products */;
 			projectDirPath = "";
@@ -251,11 +293,16 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = ManPrime/ManPrime.entitlements;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = 2WRFZ5RJ9T;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = ManPrime/Info.plist;
+				INFOPLIST_KEY_NSCameraUsageDescription = "Precisamos da câmera para sua análise facial";
+				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "Precisamos da sua galeria para você escolher e compartilhar imagens da sua análise";
+				INFOPLIST_KEY_NSUserTrackingUsageDescription = "Explicação do rastreamento";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -265,8 +312,8 @@
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = app.ManPrime;
+				MARKETING_VERSION = 1.7;
+				PRODUCT_BUNDLE_IDENTIFIER = app.manprime;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
@@ -283,11 +330,16 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = ManPrime/ManPrime.entitlements;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = 2WRFZ5RJ9T;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = ManPrime/Info.plist;
+				INFOPLIST_KEY_NSCameraUsageDescription = "Precisamos da câmera para sua análise facial";
+				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "Precisamos da sua galeria para você escolher e compartilhar imagens da sua análise";
+				INFOPLIST_KEY_NSUserTrackingUsageDescription = "Explicação do rastreamento";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -297,8 +349,8 @@
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = app.ManPrime;
+				MARKETING_VERSION = 1.7;
+				PRODUCT_BUNDLE_IDENTIFIER = app.manprime;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
@@ -332,6 +384,43 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		9414066330C875B1008641E0 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/firebase/firebase-ios-sdk";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 13.2.0;
+			};
+		};
+		94ED4DD7307978CB00DD39DF /* XCRemoteSwiftPackageReference "facebook-ios-sdk" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/facebook/facebook-ios-sdk";
+			requirement = {
+				kind = exactVersion;
+				version = 18.1.1;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		9452C25730C8B4540063E594 /* FirebaseMessaging */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 9414066330C875B1008641E0 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseMessaging;
+		};
+		9452C25930C8B45E0063E594 /* FirebaseCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 9414066330C875B1008641E0 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseCore;
+		};
+		94ED4DD8307978CB00DD39DF /* FacebookCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 94ED4DD7307978CB00DD39DF /* XCRemoteSwiftPackageReference "facebook-ios-sdk" */;
+			productName = FacebookCore;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 9491888130114473009F16E3 /* Project object */;
 }

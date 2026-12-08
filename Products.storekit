@@ -1,0 +1,246 @@
+{
+  "appPolicies" : {
+    "eula" : "",
+    "policies" : [
+      {
+        "locale" : "en_US",
+        "policyText" : "",
+        "policyURL" : ""
+      }
+    ]
+  },
+  "identifier" : "E1A8F4E0",
+  "nonRenewingSubscriptions" : [
+
+  ],
+  "products" : [
+
+  ],
+  "settings" : {
+    "_applicationInternalID" : "6792518605",
+    "_askToBuyEnabled" : false,
+    "_billingGracePeriodEnabled" : false,
+    "_billingIssuesEnabled" : false,
+    "_developerTeamID" : "2WRFZ5RJ9T",
+    "_disableDialogs" : false,
+    "_failTransactionsEnabled" : false,
+    "_lastSynchronizedDate" : 806442592.95773196,
+    "_locale" : "en_US",
+    "_renewalBillingIssuesEnabled" : false,
+    "_storefront" : "USA",
+    "_storeKitErrors" : [
+
+    ],
+    "_timeRate" : 0
+  },
+  "subscriptionGroups" : [
+    {
+      "id" : "22249334",
+      "localizations" : [
+
+      ],
+      "name" : "ManPrime_Pro",
+      "subscriptions" : [
+        {
+          "adHocOffers" : [
+
+          ],
+          "billingPlans" : [
+            {
+              "billingPlanType" : "BILLED_UPFRONT",
+              "commitmentDisplayPrice" : "39.99",
+              "displayPrice" : "39.99",
+              "internalID" : "6792603501_BILLED_UPFRONT",
+              "isEnabled" : true
+            }
+          ],
+          "codeOffers" : [
+
+          ],
+          "displayPrice" : "39.99",
+          "familyShareable" : false,
+          "groupNumber" : 3,
+          "internalID" : "6792603501",
+          "introductoryOffers" : [
+
+          ],
+          "localizations" : [
+            {
+              "description" : "Acesso por 1 ano a todos os recursos Pro do ManPrime",
+              "displayName" : "ManPrime Anual",
+              "locale" : "pt_BR"
+            }
+          ],
+          "productID" : "anual_pro",
+          "recurringSubscriptionPeriod" : "P1Y",
+          "referenceName" : "ManPrime_Pro_Anual",
+          "subscriptionGroupID" : "22249334",
+          "type" : "RecurringSubscription",
+          "winbackOffers" : [
+
+          ]
+        },
+        {
+          "adHocOffers" : [
+
+          ],
+          "billingPlans" : [
+            {
+              "billingPlanType" : "BILLED_UPFRONT",
+              "commitmentDisplayPrice" : "89.99",
+              "displayPrice" : "89.99",
+              "internalID" : "6792603901_BILLED_UPFRONT",
+              "isEnabled" : true
+            }
+          ],
+          "codeOffers" : [
+
+          ],
+          "displayPrice" : "89.99",
+          "familyShareable" : false,
+          "groupNumber" : 4,
+          "internalID" : "6792603901",
+          "introductoryOffers" : [
+
+          ],
+          "localizations" : [
+            {
+              "description" : "Acesso por 1 ano a todos os recursos Pro (oferta da roleta)",
+              "displayName" : "ManPrime Anual (Roleta)",
+              "locale" : "pt_BR"
+            }
+          ],
+          "productID" : "anualroleta_ios",
+          "recurringSubscriptionPeriod" : "P1Y",
+          "referenceName" : "ManPrime_Pro_Anual_Roleta",
+          "subscriptionGroupID" : "22249334",
+          "type" : "RecurringSubscription",
+          "winbackOffers" : [
+
+          ]
+        },
+        {
+          "adHocOffers" : [
+
+          ],
+          "billingPlans" : [
+            {
+              "billingPlanType" : "BILLED_UPFRONT",
+              "commitmentDisplayPrice" : "59.99",
+              "displayPrice" : "59.99",
+              "internalID" : "6792603902_BILLED_UPFRONT",
+              "isEnabled" : true
+            }
+          ],
+          "codeOffers" : [
+
+          ],
+          "displayPrice" : "59.99",
+          "familyShareable" : false,
+          "groupNumber" : 5,
+          "internalID" : "6792603902",
+          "introductoryOffers" : [
+
+          ],
+          "localizations" : [
+            {
+              "description" : "Acesso por 1 ano a todos os recursos Pro (oferta pós-roleta)",
+              "displayName" : "ManPrime Anual (Pós-roleta)",
+              "locale" : "pt_BR"
+            }
+          ],
+          "productID" : "anualposroleta_ios",
+          "recurringSubscriptionPeriod" : "P1Y",
+          "referenceName" : "ManPrime_Pro_Anual_PosRoleta",
+          "subscriptionGroupID" : "22249334",
+          "type" : "RecurringSubscription",
+          "winbackOffers" : [
+
+          ]
+        },
+        {
+          "adHocOffers" : [
+
+          ],
+          "billingPlans" : [
+            {
+              "billingPlanType" : "BILLED_UPFRONT",
+              "commitmentDisplayPrice" : "7.99",
+              "displayPrice" : "7.99",
+              "internalID" : "6792603688_BILLED_UPFRONT",
+              "isEnabled" : true
+            }
+          ],
+          "codeOffers" : [
+
+          ],
+          "displayPrice" : "7.99",
+          "familyShareable" : false,
+          "groupNumber" : 2,
+          "internalID" : "6792603688",
+          "introductoryOffers" : [
+
+          ],
+          "localizations" : [
+            {
+              "description" : "Acesso por 1 mês a todos os recursos Pro",
+              "displayName" : "ManPrime Mensal",
+              "locale" : "pt_BR"
+            }
+          ],
+          "productID" : "manprime_pro",
+          "recurringSubscriptionPeriod" : "P1M",
+          "referenceName" : "ManPrime_Pro_Mensal",
+          "subscriptionGroupID" : "22249334",
+          "type" : "RecurringSubscription",
+          "winbackOffers" : [
+
+          ]
+        },
+        {
+          "adHocOffers" : [
+
+          ],
+          "billingPlans" : [
+            {
+              "billingPlanType" : "BILLED_UPFRONT",
+              "commitmentDisplayPrice" : "2.99",
+              "displayPrice" : "2.99",
+              "internalID" : "6792603439_BILLED_UPFRONT",
+              "isEnabled" : true
+            }
+          ],
+          "codeOffers" : [
+
+          ],
+          "displayPrice" : "2.99",
+          "familyShareable" : false,
+          "groupNumber" : 1,
+          "internalID" : "6792603439",
+          "introductoryOffers" : [
+
+          ],
+          "localizations" : [
+            {
+              "description" : "Acesso por uma semana a todos os recursos Pro",
+              "displayName" : "ManPrime Semanal",
+              "locale" : "pt_BR"
+            }
+          ],
+          "productID" : "semanal_pro",
+          "recurringSubscriptionPeriod" : "P1W",
+          "referenceName" : "ManPrime_Pro_Semanal",
+          "subscriptionGroupID" : "22249334",
+          "type" : "RecurringSubscription",
+          "winbackOffers" : [
+
+          ]
+        }
+      ]
+    }
+  ],
+  "version" : {
+    "major" : 5,
+    "minor" : 0
+  }
+}

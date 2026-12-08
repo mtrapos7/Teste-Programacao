@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleLocalizations</key>
+	<array>
+		<string>pt-br</string>
+		<string>en</string>
+		<string>fr</string>
+		<string>de</string>
+		<string>es-419</string>
+		<string>es</string>
+	</array>
+	<key>CFBundleShortVersionString</key>
+	<string>1.8</string>
+	<key>Face</key>
+	<string></string>
+	<key>FacebookAdvertiserIDCollectionEnabled</key>
+	<false/>
+	<key>FacebookAppID</key>
+	<string>949720867519719</string>
+	<key>FacebookAutoLogAppEventsEnabled</key>
+	<true/>
+	<key>FacebookClientToken</key>
+	<string>57c7b775de6a47dd7341aa207e322fa3</string>
+	<key>FacebookDisplayName</key>
+	<string>ManPrime</string>
+	<key>NSPhotoLibraryUsageDescription</key>
+	<string>Precisamos da sua galeria para você escolher e compartilhar imagens da sua análise</string>
+	<key>NSUserTrackingUsageDescription</key>
+	<string>Usamos essa permissão para medir quais anúncios trazem pessoas ao ManPrime e mostrar anúncios mais relevantes para você.</string>
+	<key>UIBackgroundModes</key>
+	<array>
+		<string>remote-notification</string>
+	</array>
+</dict>
+</plist>

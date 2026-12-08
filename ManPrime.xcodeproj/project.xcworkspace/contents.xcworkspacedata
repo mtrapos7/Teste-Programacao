@@ -4,4 +4,11 @@
    <FileRef
       location = "self:">
    </FileRef>
+   <Group
+      location = "group:Recovered"
+      name = "Recovered">
+      <FileRef
+         location = "group:Info.plist">
+      </FileRef>
+   </Group>
 </Workspace>
